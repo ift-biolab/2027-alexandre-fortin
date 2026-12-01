@@ -11,7 +11,7 @@ title: "Home"
 | Student or team | Alexandre Fortin |
 | Academic year | 2026–2027 |
 | Level | A5 |
-| Project title | To be completed |
+| Project title | Braille limit on Mycellium |
 | Supervisor | Vivien Roussel |
 | Current status | To be completed |
 
