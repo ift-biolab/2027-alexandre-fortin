@@ -8,10 +8,11 @@ title: "Home"
 
 | Field | Value |
 |---|---|
-| Student or team | To be completed |
-| Programme and cohort | To be completed |
+| Student or team | Alexandre Fortin |
+| Academic year | 2026–2027 |
+| Level | A5 |
 | Project title | To be completed |
-| Supervisor | To be completed |
+| Supervisor | Vivien Roussel |
 | Current status | To be completed |
 
 ## Documentation
