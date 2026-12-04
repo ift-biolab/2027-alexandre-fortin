@@ -3,7 +3,6 @@ title: "Overview"
 weight: 10
 ---
 
-> Placeholder content. Replace the prompts with your own work.
 
 ## Context
 
