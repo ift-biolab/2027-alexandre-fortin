@@ -7,19 +7,19 @@ weight: 30
 
 Working with braille is a common thing in art and design world. The Blind, a French artist who uses braille language system to make grafitti in different country :
 
-![One of The Blind’s work in Germany](image (1).png)
+![One of The Blind’s work in Germany](image(1).png)
 
 
 Kotora Studio are making a lot of different art pieces with hand punched braille working on on material, surfaces and superposition of medium :
 
-![this very moment, 2025,  KOTORA Studio](image (2).png)
+![this very moment, 2025,  KOTORA Studio](image(2).png)
 
 
 An artwork using living algae (Marimo) to store binary information. Light exposure changes the organisms' physical state: floating or sinking represents 0 or 1.
 
 The project explores how living organisms can become actual information-storage media.
 
-![Cryptographic Beings – Michael Sedbon (2023)](image (3).png)
+![Cryptographic Beings – Michael Sedbon (2023)](image(3).png)
 
 
 Ray Nachum, who did the cover for the album ANTI of Rihanna, puts braille in most of his work. In this one, the INVISIBLE CHAIR questions the meaning of vision itself. What does it mean to see ? How are we suppose to see ? This chair, “invisible” for most of us, holds a message for the one who know how to read differently, read with touch.
