@@ -11,6 +11,13 @@ Two things frame the project:
 The mold method from class (printed mold, lignocellulosic substrate, drying in the mold), which is my starting point.
 Mold contact and skin [1], which shows that what touches the mycelium shapes how it looks.
 
+Two things frame the project:
+
+
+The mold method from class (printed mold, lignocellulosic substrate, drying in the mold), which is my starting point.
+
+Mold contact and skin [1], which shows that what touches the mycelium shapes how it looks.
+
 ## Objectives
 
 Research question: Can mycelium composite carry braille that can be read by touch?
