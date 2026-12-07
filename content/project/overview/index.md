@@ -13,16 +13,18 @@ Mold contact and skin [1], which shows that what touches the mycelium shapes how
 
 ## Objectives
 
-What we explore and why
-Research question: can mycelium composite carry braille that can be read by eye and by touch?
-Sub-question:
-    Which dome size gives complete, solid dots?
+Research question: Can mycelium composite carry braille that can be read by touch?
 
-Writing a short word is a concrete test: every dot has to come out whole and in the right place for the word to be read. It also asks mycelium to hold a message, not only a texture, in a form that a tactile data object could use [5].
+Sub-question:
+Which is the smallest dome size that gives complete, solid dots?
+
+Every dot has to come out whole and in the right place for the word to be read. It also asks mycelium to hold a message, not only a texture, in a form that a tactile data object could use [5].
 ## Student or team
 
 Alexandre FORTIN
+
 Supervisor : Vivien ROUSSEL
+
 2026/2027
 
 ## Current status
