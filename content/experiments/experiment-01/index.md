@@ -65,8 +65,18 @@ The wrapepr is an obvious change. Too much humidity, no air flow at all.
 
 ![first mold design](mold_1.png)
 
-First mold design
+First mould design
+
 
 ![second mold design](mold_2.png)
 
+Second mould design
+
+![Mixture](mixture.png)
+
+Dry mixture in bowl
+
+![WrappedMould](wrapped.png)
+
+Wrapped mould. Failed attempt
 
